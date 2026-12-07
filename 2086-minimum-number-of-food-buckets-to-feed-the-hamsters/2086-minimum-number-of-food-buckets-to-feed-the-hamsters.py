@@ -6,7 +6,7 @@ class Solution:
             if hamsters[i] == "H":
                 if i + 1 < n and hamsters[i + 1] == ".":
                     ans += 1
-                    # Skip the next two positions.
+                    
                     i += 2
                 elif i - 1 >= 0 and hamsters[i - 1] == ".":
                     ans += 1
