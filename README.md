@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3033-modify-the-matrix](https://github.com/anushkaptl07/Leetcode/tree/master/3033-modify-the-matrix) |
 | [3046-split-the-array](https://github.com/anushkaptl07/Leetcode/tree/master/3046-split-the-array) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/anushkaptl07/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/anushkaptl07/Leetcode/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 | [3206-alternating-groups-i](https://github.com/anushkaptl07/Leetcode/tree/master/3206-alternating-groups-i) |
 | [3248-snake-in-matrix](https://github.com/anushkaptl07/Leetcode/tree/master/3248-snake-in-matrix) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anushkaptl07/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/anushkaptl07/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/anushkaptl07/Leetcode/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [3033-modify-the-matrix](https://github.com/anushkaptl07/Leetcode/tree/master/3033-modify-the-matrix) |
+| [3195-find-the-minimum-area-to-cover-all-ones-i](https://github.com/anushkaptl07/Leetcode/tree/master/3195-find-the-minimum-area-to-cover-all-ones-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/anushkaptl07/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/anushkaptl07/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Backtracking
