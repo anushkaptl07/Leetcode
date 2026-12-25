@@ -291,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/anushkaptl07/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/anushkaptl07/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0263-ugly-number](https://github.com/anushkaptl07/Leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/anushkaptl07/Leetcode/tree/master/0319-bulb-switcher) |
 | [0384-shuffle-an-array](https://github.com/anushkaptl07/Leetcode/tree/master/0384-shuffle-an-array) |
 | [0400-nth-digit](https://github.com/anushkaptl07/Leetcode/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/anushkaptl07/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -649,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anushkaptl07/Leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/anushkaptl07/Leetcode/tree/master/1025-divisor-game) |
 ## Impartial Game
 |  |
