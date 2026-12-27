@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/anushkaptl07/Leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3853-merge-close-characters](https://github.com/anushkaptl07/Leetcode/tree/master/3853-merge-close-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anushkaptl07/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/anushkaptl07/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/anushkaptl07/Leetcode/tree/master/3921-score-validator) |
 | [3941-password-strength](https://github.com/anushkaptl07/Leetcode/tree/master/3941-password-strength) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/anushkaptl07/Leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3612-process-string-with-special-operations-i](https://github.com/anushkaptl07/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/anushkaptl07/Leetcode/tree/master/3614-process-string-with-special-operations-ii) |
 | [3853-merge-close-characters](https://github.com/anushkaptl07/Leetcode/tree/master/3853-merge-close-characters) |
+| [3894-traffic-signal-color](https://github.com/anushkaptl07/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/anushkaptl07/Leetcode/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/anushkaptl07/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/anushkaptl07/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3870-count-commas-in-range](https://github.com/anushkaptl07/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/anushkaptl07/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/anushkaptl07/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/anushkaptl07/Leetcode/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/anushkaptl07/Leetcode/tree/master/3945-digit-frequency-score) |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/anushkaptl07/Leetcode/tree/master/4021-minimum-operations-to-make-a-rotated-palindrome-i) |
